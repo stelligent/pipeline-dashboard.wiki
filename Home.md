@@ -12,4 +12,4 @@
 1. Enter a Source code URL: `https://github.com/stelligent/pipeline-dashboard`
 1. In the SAM template section, click on **Browse** and upload the most recent [template-sar.yml](https://github.com/stelligent/pipeline-dashboard/blob/master/template-sar.yml) file
 1. Click **Publish version**
-1. Test from a separate AWS account
+1. Test from a separate AWS account using [AWS Lambda](https://console.aws.amazon.com/lambda/) and choosing the **Serverless Application Repository** after clicking the **Create function** button.
